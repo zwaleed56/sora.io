@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SORA — Object &amp; Living | Minimalist Home, Tech &amp; Lifestyle</title>
+  <meta name="description" content="Thoughtfully designed everyday objects for calm living. Minimalist lighting, desk tech, ceramics, and textiles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store announcement">
+    <span>Complimentary carbon-neutral shipping on orders over <strong>$150</strong></span>
+    <span class="sep">·</span>
+    <span class="extra-msg">Use code <strong>SORA15</strong> for 15% off your first order</span>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="icon-btn mobile-menu-btn" id="openMobileMenuBtn" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="14" y2="17"></line>
+          </svg>
+        </button>
+        <a href="#top" class="brand" aria-label="SORA home">
+          SORA<span class="brand-dot" aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#catalog" class="nav-link active" data-nav-cat="All">Shop All</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="Lighting">Lighting</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="Desk & Tech">Desk &amp; Tech</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="Home Objects">Home Objects</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="Living">Living</a>
+        <a href="#story" class="nav-link">Journal</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="toggleSearchBtn" aria-label="Search products" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="openOrdersBtn" aria-label="Order history" title="Recent Orders">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M5 20c0-3.8 3.1-6 7-6s7 2.2 7 6"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="openWishlistBtn" aria-label="Open wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"></path>
+          </svg>
+          <span class="badge-count accent" id="wishlistBadge">0</span>
+        </button>
+
+        <button class="icon-btn" id="openCartBtn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-bar-panel" id="searchPanel" aria-hidden="true">
+      <div class="container">
+        <div class="search-form-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          <input type="search" id="searchInput" placeholder="Search lamps, stoneware, speakers, travertine..." autocomplete="off" />
+          <button type="button" class="search-clear-btn" id="searchClearBtn">Clear</button>
+          <button type="button" class="icon-btn" id="closeSearchBtn" aria-label="Close search" style="width:32px;height:32px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy-col">
+          <span class="hero-eyebrow">Autumn / Winter Collection</span>
+          <h1 class="hero-title">
+            Quiet objects for <em>considered</em> living.
+          </h1>
+          <p class="hero-copy">
+            Sculptural lighting, tactile desk acoustics, and natural stone essentials — crafted to bring lasting calm and clarity to modern spaces.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#catalog" class="btn btn-primary">
+              Explore Collection
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#story" class="btn btn-outline">Our Craft Philosophy</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>12</strong>
+              <span>Signature Editions</span>
+            </div>
+            <div class="hero-stat">
+              <strong>4.9★</strong>
+              <span>Average Rating</span>
+            </div>
+            <div class="hero-stat">
+              <strong>2 Yr</strong>
+              <span>Atelier Warranty</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media-wrap">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero.jpg" alt="Sunlit minimalist living room shelf featuring ceramic lamp, stoneware vase, and aluminum speaker" />
+          </div>
+          <button class="hero-float-card" id="heroFeaturedCard" aria-label="View featured Solis Ceramic Lamp">
+            <div class="hero-float-thumb">
+              <img src="assets/images/product-lamp.jpg" alt="Solis Ceramic Lamp" />
+            </div>
+            <div class="hero-float-meta">
+              <span>Featured Object</span>
+              <strong>Solis Ceramic Lamp</strong>
+              <small>$185 · Stoneware &amp; linen</small>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Strip -->
+    <section class="category-strip" aria-label="Shop by category">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-eyebrow">Departments</p>
+            <h2 class="section-title">Shop by room &amp; ritual</h2>
+          </div>
+          <a href="#catalog" class="btn btn-ghost btn-sm" id="viewAllCatsLink">View all objects →</a>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Filterable Product Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-eyebrow">Curated Archive</p>
+            <h2 class="section-title">All Objects</h2>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="categoryPills" role="tablist" aria-label="Filter by category"></div>
+
+          <div class="toolbar-right">
+            <span class="results-label" id="resultsCount">12 objects</span>
+
+            <label class="price-filter-wrap" for="priceRange">
+              <span>Max: <strong id="priceRangeVal">$400</strong></span>
+              <input type="range" id="priceRange" min="50" max="400" step="10" value="400" />
+            </label>
+
+            <select id="sortSelect" class="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="newest">Sort: New Arrivals</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Sort: Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-search-banner" id="activeSearchBanner">
+          <span>Showing results for <strong id="activeSearchTerm">""</strong></span>
+          <button class="btn btn-ghost btn-sm" id="resetFiltersBtn">Reset filters</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Editorial Lookbook Story -->
+    <section class="story-section" id="story">
+      <div class="container">
+        <div class="story-card">
+          <div class="story-media">
+            <img src="assets/images/lookbook.jpg" alt="Minimalist pale oak workspace with matte black desk lamp, ceramic espresso mug, and linen notebook" />
+          </div>
+          <div class="story-content">
+            <p class="section-eyebrow">Edition 04 · Calm Workspace</p>
+            <h2 class="section-title">Designed to outlast seasonal noise.</h2>
+            <p>
+              We partner with small-batch ceramicists in Mino, stone quarries in Tuscany, and precision aluminum mills in Northern Europe. Every object begins with honest materials that age gracefully with daily touch.
+            </p>
+            <div class="story-highlights">
+              <div>
+                <strong>Natural Materials</strong>
+                <span>Travertine, oak, merino &amp; recycled aluminum</span>
+              </div>
+              <div>
+                <strong>Plastic-Free Packaging</strong>
+                <span>Molded pulp trays &amp; unbleached kraft boxes</span>
+              </div>
+            </div>
+            <div>
+              <button class="btn btn-primary" data-jump-cat="Desk & Tech">Shop Desk &amp; Tech</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Bar -->
+    <section class="values-section" aria-label="Store promises">
+      <div class="container">
+        <div class="values-grid">
+          <div class="value-item">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h4>Free Express Over $150</h4>
+            <p>Carbon-neutral worldwide delivery dispatched within 48 hours from our studio warehouse.</p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h4>2-Year Atelier Warranty</h4>
+            <p>Every lighting fixture and audio instrument is backed by repair-first support and spare parts.</p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1 4 1 10 7 10"></polyline>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+              </svg>
+            </div>
+            <h4>30-Day Home Trial</h4>
+            <p>Live with your objects in your own light. Return effortlessly if anything feels out of place.</p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <h4>Small-Batch Crafted</h4>
+            <p>Produced in numbered seasonal runs to eliminate excess inventory and material waste.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <p class="section-eyebrow">The SORA Dispatch</p>
+            <h2>Notes on quiet spaces &amp; early drops.</h2>
+            <p>Receive 10% off your first order with code <strong>WELCOME10</strong>, plus occasional essays and private previews.</p>
+          </div>
+          <div>
+            <form class="newsletter-form" id="newsletterForm">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input type="email" id="newsletterEmail" placeholder="you@example.com" required />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+            <p class="newsletter-note">Frontend demo — no emails are actually stored or transmitted.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">SORA<span class="brand-dot" aria-hidden="true"></span></a>
+          <p>Everyday home objects, cordless lighting, and refined desk acoustics designed for warmth, longevity, and visual calm.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Shop</h5>
+          <ul>
+            <li><button data-jump-cat="All">All Objects</button></li>
+            <li><button data-jump-cat="Lighting">Lighting</button></li>
+            <li><button data-jump-cat="Desk & Tech">Desk &amp; Tech</button></li>
+            <li><button data-jump-cat="Home Objects">Home Objects</button></li>
+            <li><button data-jump-cat="Living">Living</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Account</h5>
+          <ul>
+            <li><button id="footerCartBtn">Shopping Bag</button></li>
+            <li><button id="footerWishlistBtn">Saved Wishlist</button></li>
+            <li><button id="footerOrdersBtn">Order History</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Atelier</h5>
+          <ul>
+            <li><a href="#story">Craft Philosophy</a></li>
+            <li><span style="font-size:0.875rem;color:var(--ink-secondary);">hello@sora-living.demo</span></li>
+            <li><span style="font-size:0.875rem;color:var(--ink-secondary);">Copenhagen · Tokyo</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SORA Object &amp; Living. All rights reserved.</span>
+        <span class="footer-demo-tag">Frontend-only demo · Local state &amp; simulated checkout</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="drawer left" id="mobileNavDrawer" aria-label="Mobile menu" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>SORA<span class="brand-dot"></span></h3>
+      <button class="icon-btn" data-close-all aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <nav class="mobile-nav-list">
+        <button data-mobile-cat="All">Shop All</button>
+        <button data-mobile-cat="Lighting">Lighting</button>
+        <button data-mobile-cat="Desk & Tech">Desk &amp; Tech</button>
+        <button data-mobile-cat="Home Objects">Home Objects</button>
+        <button data-mobile-cat="Living">Living</button>
+        <a href="#story" data-close-all>Our Story</a>
+        <button id="mobileOrdersBtn">Recent Orders</button>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Bag <span class="drawer-count" id="cartDrawerCount">(0)</span></h3>
+      <button class="icon-btn" data-close-all aria-label="Close bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="shipping-meter" id="shippingMeter"></div>
+    <div class="drawer-body" id="cartDrawerBody"></div>
+    <div class="drawer-footer" id="cartDrawerFooter"></div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside class="drawer" id="wishlistDrawer" aria-label="Saved wishlist" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Wishlist <span class="drawer-count" id="wishlistDrawerCount">(0)</span></h3>
+      <button class="icon-btn" data-close-all aria-label="Close wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="wishlistDrawerBody"></div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-label="Product details" aria-hidden="true">
+    <button class="modal-close-float" data-close-all aria-label="Close product details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="width:18px;height:18px;">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div id="quickViewContent"></div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal modal-narrow" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout" aria-hidden="true">
+    <div class="modal-header-bar">
+      <h3>Checkout</h3>
+      <button class="icon-btn" data-close-all aria-label="Close checkout">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-scroll-body" id="checkoutContent"></div>
+  </div>
+
+  <!-- Orders History Modal -->
+  <div class="modal modal-narrow" id="ordersModal" role="dialog" aria-modal="true" aria-label="Recent orders" aria-hidden="true">
+    <div class="modal-header-bar">
+      <h3>Recent Orders</h3>
+      <button class="icon-btn" data-close-all aria-label="Close orders">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-scroll-body" id="ordersContent"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

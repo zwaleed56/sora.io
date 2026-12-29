@@ -1,2 +1,0 @@
-"# sora.io" 
-"# sora" 
